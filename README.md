@@ -8,4 +8,4 @@ cd scanerlistam3y
 
 ls
 
-python3 vintage.py
+python3 VΞGΞТΛ⚡₸V_v6.py
